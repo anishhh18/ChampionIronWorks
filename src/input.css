@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  /* ===== BACKGROUNDS ===== */
+  --bg-main: #f8f6f0; /* Ivory */
+  --bg-section: #eef1f3; /* Soft cool grey */
+  --bg-card: #ffffff;
+
+  /* ===== BRAND / PRIMARY ===== */
+  --primary: #315a7d; /* Steel Blue */
+  --primary-hover: #264965;
+  --accent: #e5b93f; /* Warm Yellow */
+
+  /* ===== TEXT ===== */
+  --text-heading: #17212b;
+  --text-primary: #26333f;
+  --text-secondary: #586572;
+  --text-muted: #7a858e;
+
+  /* ===== BORDERS ===== */
+  --border: #d3d8dc;
+  --border-light: #e7eaec;
+
+  /* ===== BUTTONS ===== */
+  --btn-primary: #315a7d;
+  --btn-primary-hover: #264965;
+  --btn-primary-text: #ffffff;
+
+  --btn-silver: #c8ced2;
+  --btn-silver-hover: #aeb7bd;
+  --btn-silver-text: #17212b;
+
+  /* ===== EXTRA ===== */
+  --white: #ffffff;
+  --black: #111111;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  background: var(--bg-main);
+}
+header {
+  background: var(--bg-card);
+  border-color: var(--border);
+}
+.comName {
+  color: var(--text-heading);
+}
+.navBtn {
+  background: transparent;
+  color: var(--text-primary);
+  border-color: transparent;
+}
+.navBtn:hover {
+  background: var(--btn-primary);
+  color: var(--white);
+  border-color: var(--btn-primary);
+}
+.hero {
+  background: var(--bg-main);
+}
+.heroBtn,
+.conBtn {
+  background: var(--btn-primary);
+  color: var(--btn-primary-text);
+  border-color: var(--btn-primary);
+  transition: 0.2s ease-out;
+}
+.heroBtn:hover,
+.conBtn:hover {
+  background: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
+  transform: translateY(-2px);
+}
+.ourWBtn {
+  background: var(--btn-silver);
+  color: var(--btn-silver-text);
+  border-color: var(--btn-silver);
+  transition: 0.2s ease;
+}
+.ourWBtn:hover {
+  background: var(--btn-silver-hover);
+  border-color: var(--btn-silver-hover);
+  transform: translateY(-2px);
+}
+.textSec {
+  color: var(--text-secondary);
+}
+.textPrimary {
+  color: var(--text-heading);
+}
+.bgSec {
+  background: var(--bg-section);
+}
+.card {
+  background: var(--bg-card);
+  color: var(--text-heading);
+  border-color: var(--border);
+  border-radius: 10px;
+  transition: 0.2s ease-out;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+.imgCard{
+  transition: 0.3s ease;
+  box-shadow: 0.3 ease;
+}
+.imgCard:hover{
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(23, 33, 43, 0.12);
+}
+footer {
+  background: var(--bg-section);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+.footerTitle {
+  color: var(--text-heading);
+}
+
+.footerText {
+  color: var(--text-secondary);
+}
+
+.footerLink {
+  color: var(--text-primary);
+  transition: 0.2s;
+}
+
+.footerLink:hover {
+  color: var(--primary);
+}
+
+.footerBottom {
+  color: var(--text-muted);
+}
+/* popuo */
+
+.popupOverlay{
+  animation: fadeIn 0.2s ease;
+}
+.popup{
+  animation: popupIn 0.25s ease;
+  background: var(--bg-card);
+  border-color: var(--border);
+  color: var(--text-primary);
+  border-radius: 5px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes popupIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
