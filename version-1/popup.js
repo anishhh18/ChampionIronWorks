@@ -10,7 +10,7 @@ const newhtml = `
           <a href="https://maps.app.goo.gl/4TdJL3ztRQVtYeiF9" target="_blank">Address : 6A, Indian Mirro Street, Kolkata - 700013</a>
         </div>
         <div class="border mt-2.5 text-center">
-          <a href="https://maps.app.goo.gl/4TdJL3ztRQVtYeiF9" target="_blank">Call us</a>
+          <a href="tel:919830223865" target="_blank">Call us</a>
         </div>
     </div>`;
 const popupBody = document.body;
